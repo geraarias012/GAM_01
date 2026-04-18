@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AFN_01</string>
+    <string name="tvAgeLabel">Ingrese su edad</string>
+    <string name="etAgeHint">0</string>
+    <string name="btVerText">Verificar</string>
+    <string name="VerificationInvalid">Ingrese una edad válida</string>
+    <string name="VerificationTrue">Usted SI puede votar</string>
+    <string name="VerificationFalse">Usted NO puede votar</string>
+</resources>

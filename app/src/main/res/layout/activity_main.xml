@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:id="@+id/tvAgeLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tvAgeLabel"
+        android:gravity="center"
+        android:padding="16dp"
+        android:textSize="20sp"
+        android:background="@color/blue"
+        android:textColor="@color/white"
+        />
+
+    <EditText
+        android:id="@+id/etAge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="@string/etAgeHint"
+        android:textSize="20sp"
+        android:textAlignment="center"
+        android:inputType="number"
+        />
+
+    <Button
+        android:id="@+id/btVer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btVerText"
+        android:layout_marginTop="16dp"
+        android:textSize="20sp"
+        android:backgroundTint="@color/dark_green"
+        />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:gravity="center"
+        android:padding="16dp"
+        android:textSize="20sp"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/gray"
+        />
+
+</LinearLayout>
